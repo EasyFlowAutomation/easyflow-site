@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="A sales pipeline that moves itself: every lead tracked in one place, followed up automatically, and booked, so no lead is left sitting." />
+    <link rel="canonical" href="https://easyflowautomation.com/sales-pipeline" />
+    <meta property="og:title" content="Sales Pipeline Automation | EasyFlow Automation" />
+    <meta property="og:description" content="A sales pipeline that moves itself: every lead tracked in one place, followed up automatically, and booked, so no lead is left sitting." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://easyflowautomation.com/sales-pipeline" />
+    <meta property="og:image" content="https://easyflowautomation.com/assets/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <title>Sales Pipeline Automation | EasyFlow Automation</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "EasyFlow Automation", "url": "https://easyflowautomation.com/", "logo": "https://easyflowautomation.com/assets/logo.png", "telephone": "+1-785-645-2184", "email": "info@easyflowautomation.com", "priceRange": "$$", "description": "AI phone answering and automation for local businesses. Answers every call, books appointments, and sends summaries, 24/7 in 20+ languages.", "address": {"@type": "PostalAddress", "addressLocality": "Peabody", "addressRegion": "MA", "addressCountry": "US"}, "areaServed": "North Shore, Massachusetts", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a CRM already?", "acceptedAnswer": {"@type": "Answer", "text": "No. We set up a simple pipeline for you, or connect the CRM you already use."}}, {"@type": "Question", "name": "How much do I have to learn?", "acceptedAnswer": {"@type": "Answer", "text": "Very little. You get a clean view and summaries; the automation does the chasing."}}, {"@type": "Question", "name": "What happens when a lead replies?", "acceptedAnswer": {"@type": "Answer", "text": "The automation stops and hands it to you, with the full history attached."}}]}</script>
+    <style>
+:root{--navy:#08294d;--blue:#0a84e6;--blue-deep:#0057c2;--cyan:#37c8f5;--bg:#ffffff;--bg-soft:#f4f9fe;--tint:#e6f3fd;--ink:#0d2438;--muted:#47617a;--line:#d7e7f5;--header-bg:rgba(255,255,255,.92);--shadow:0 10px 30px rgba(8,41,77,.10);--radius:18px}
+@media (prefers-color-scheme:dark){:root{--navy:#eaf4fd;--bg:#06182e;--bg-soft:#082540;--tint:#0b3057;--ink:#eaf4fd;--muted:#a8c6de;--line:#16406e;--header-bg:rgba(6,24,46,.92);--shadow:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--blue-deep)}@media (prefers-color-scheme:dark){a{color:var(--cyan)}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:56px;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-height:44px}
+.brand img{width:36px;height:36px;display:block}
+.brand .word{line-height:1.05}.brand .word b{font-size:1.3rem;font-weight:800;letter-spacing:-.01em;color:var(--navy);display:block}
+.brand .word b span{color:var(--blue)}.brand .word small{font-size:.62rem;font-weight:600;letter-spacing:.34em;color:var(--muted)}
+.bar .bar-phone{font-weight:700;color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;border-radius:999px;padding:12px 24px;min-height:48px;transition:background .15s ease}
+.btn:hover{background:var(--blue-deep)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.btn-try{padding:10px 22px;min-height:44px}
+.hero{padding:46px 0 44px;text-align:center}
+.hero h1{font-size:clamp(2.1rem,5vw,3.2rem);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin:0 auto 18px;max-width:16em;color:var(--navy)}
+.hero h1 span{color:var(--blue)}
+.hero p.lede{font-size:clamp(1.02rem,2vw,1.15rem);color:var(--muted);margin:0 auto 26px;max-width:38em}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center}
+.btn-big{font-size:1.05rem;padding:14px 30px;min-height:54px}
+.hero .plain-number{font-size:1rem;color:var(--muted)}
+.hero .plain-number a{font-weight:800;color:var(--navy);text-decoration:none;white-space:nowrap}
+.hero .points{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;color:var(--muted);font-weight:600;font-size:.95rem}
+.hero .points li{display:inline-flex;align-items:center;gap:8px}
+.tick{color:var(--blue);flex:none}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero>*{animation:rise .9s ease both}.hero>*:nth-child(2){animation-delay:.08s}.hero>*:nth-child(3){animation-delay:.16s}.hero>*:nth-child(4){animation-delay:.24s}
+section{padding:56px 0}section.alt{background:var(--bg-soft)}
+h2{font-size:clamp(1.5rem,3.4vw,2rem);font-weight:800;letter-spacing:-.015em;color:var(--navy);margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 auto 36px;max-width:38em}
+.checks{list-style:none;margin:0 auto;padding:0;max-width:860px;display:grid;grid-template-columns:1fr 1fr;gap:16px 44px;text-align:left}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-size:1rem}
+.checks .ck{flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.checks b{color:var(--navy);display:block}
+.checks span{color:var(--muted)}
+.steps{counter-reset:step;max-width:760px;margin:0 auto;display:grid;gap:18px}
+.step{display:flex;gap:16px;align-items:flex-start}
+.step .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.step h3{margin:4px 0 2px;font-size:1.05rem;color:var(--navy)}
+.step p{margin:0;color:var(--muted)}
+.callband{background:linear-gradient(120deg,var(--blue-deep),var(--blue) 60%,#1a9be8);color:#fff;text-align:center;padding:54px 0}
+.callband h2{color:#fff}.callband p{color:#dcefff;margin:0 auto 26px;max-width:32em}
+.callband .btn{background:#fff;color:var(--blue-deep);font-size:1.08rem;padding:15px 32px;min-height:56px}
+.callband .btn:hover{background:var(--tint)}
+.faq{max-width:760px;margin:0 auto;display:grid;gap:22px}
+.faq h3{margin:0 0 4px;font-size:1.05rem;color:var(--navy)}
+.faq p{margin:0;color:var(--muted)}
+form{position:relative;max-width:560px;margin:0 auto;display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%;font-size:1.02rem}
+.form-note{text-align:center;color:var(--muted);font-size:.92rem;margin:4px 0 0}
+.form-status{display:none;border-radius:12px;padding:14px 16px;font-size:.96rem;line-height:1.5;border:1px solid var(--line);background:var(--bg)}
+.form-status.show{display:block}
+.form-status.success{border-color:#22c55e;background:#f0fdf4;color:#14532d}
+.form-status.error{border-color:#f59e0b;background:#fffbeb;color:#78350f}
+@media (prefers-color-scheme:dark){.form-status.success{background:#052e16;color:#bbf7d0;border-color:#166534}.form-status.error{background:#451a03;color:#fde68a;border-color:#92400e}}
+.form-status b{display:block;margin-bottom:2px}
+.hp{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;clip-path:inset(50%)}
+footer{border-top:1px solid var(--line);padding:30px 0 36px;background:var(--bg-soft)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+.foot .brand{min-height:44px}
+.foot a{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.foot .fine{width:100%;color:var(--muted);font-size:.88rem;margin:6px 0 0}
+@media (max-width:720px){.checks{grid-template-columns:1fr;max-width:520px}.bar{gap:8px;flex-wrap:wrap}.bar .brand{margin-right:0;gap:8px}.foot .brand{gap:8px}.bar .brand img,.foot .brand img{width:34px;height:34px}.bar .brand .word b,.foot .brand .word b{font-size:1.02rem}.bar .brand .word small,.foot .brand .word small{display:none}.bar .bar-phone{font-size:.9rem;margin-left:auto;padding:0 2px}.bar .bar-phone svg{display:none}.btn-try{padding:10px 16px}.hero{padding:32px 0 30px}.hero h1{font-size:1.75rem;line-height:1.14}section{padding:44px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.hero>*{animation:none}}
+</style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="/" aria-label="EasyFlow Automation home">
+          <img src="assets/logo.png" alt="" />
+          <span class="word"><b>Easy<span>Flow</span></b><small>AUTOMATION</small></span>
+        </a>
+        <a class="bar-phone" href="tel:+17856452184"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (785) 645-2184</a>
+        <a class="btn btn-try" href="tel:+17856452184">Try now</a>
+      </div>
+    </header>
+    <main id="top">
+      <div class="wrap hero">
+        <h1>Every lead tracked. <span>Every follow-up sent.</span></h1>
+        <p class="lede">Leads die in sticky notes and forgotten inboxes. We put every lead in one pipeline that moves itself: tracked, followed up, and booked, so you can see your whole business at a glance.</p>
+        <div class="cta-row">
+          <a class="btn btn-big" href="tel:+17856452184"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call the assistant</a>
+          <span class="plain-number">Hear our AI live: <a href="tel:+17856452184">(785) 645-2184</a></span>
+        </div>
+        <ul class="points">
+          <li><svg class="tick" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Set up for you in days</li>
+<li><svg class="tick" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Works with the tools you already use</li>
+<li><svg class="tick" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free to try for two weeks</li>
+        </ul>
+      </div>
+      <section class="alt">
+        <div class="wrap">
+          <h2>A pipeline that does the chasing</h2>
+          <p class="sub">You see everything. You chase nothing.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>One pipeline for every lead</b><span>Calls, forms, texts, and referrals, all in one place.</span></div></li>
+<li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Automatic follow-ups</b><span>Polite, persistent nudges until the lead answers.</span></div></li>
+<li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Appointments booked</b><span>Interested leads go straight onto your calendar.</span></div></li>
+<li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Stale quotes flagged</b><span>Quotes sitting too long get flagged before they go cold.</span></div></li>
+<li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>No lead left sitting</b><span>A daily view of what is new, what is waiting, and what is stuck.</span></div></li>
+<li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Reports you will actually read</b><span>Leads in, jobs won, money on the table. Simple.</span></div></li>
+          </ul>
+        </div>
+      </section>
+      <div class="callband">
+        <div class="wrap">
+          <h2>Start with the phones, add the rest as you grow</h2>
+          <p>Our AI phone assistant is the front door. Call it now and hear how it treats your customers.</p>
+          <a class="btn" href="tel:+17856452184"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Try now: (785) 645-2184</a>
+        </div>
+      </div>
+      <section>
+        <div class="wrap">
+          <h2>Set up in days, not months</h2>
+          <p class="sub">We do the setup for you. Local people, real support.</p>
+          <div class="steps">
+            <div class="step"><span class="n">1</span><div><h3>Tell us where the hours go</h3><p>The inbox, the chasing, the paperwork. We map what eats your week.</p></div></div>
+            <div class="step"><span class="n">2</span><div><h3>We build and connect it</h3><p>Your tools, your rules, your voice. Tested with you before it goes live.</p></div></div>
+            <div class="step"><span class="n">3</span><div><h3>Your business runs itself a little more</h3><p>And you get the summaries, not the busywork.</p></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="wrap">
+          <h2>Common questions</h2>
+          <p class="sub">Straight answers, no fine print.</p>
+          <div class="faq">
+            <div><h3>Do I need a CRM already?</h3><p>No. We set up a simple pipeline for you, or connect the CRM you already use.</p></div>
+<div><h3>How much do I have to learn?</h3><p>Very little. You get a clean view and summaries; the automation does the chasing.</p></div>
+<div><h3>What happens when a lead replies?</h3><p>The automation stops and hands it to you, with the full history attached.</p></div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <h2>Prefer to talk to a person?</h2>
+          <p class="sub">Send a note and we will get back to you. Plans start at $250/month, free to try for two weeks.</p>
+          <form id="contact-form" action="https://formsubmit.co/info@easyflowautomation.com" method="POST">
+            <input type="hidden" name="_subject" value="New EasyFlow inquiry from the website" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="true" />
+            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <label>Name <input type="text" name="name" autocomplete="name" required /></label>
+            <label>Email <input type="email" name="email" autocomplete="email" required /></label>
+            <label>Phone <input type="tel" name="phone" autocomplete="tel" /></label>
+            <label>What should we automate? <textarea name="message" required></textarea></label>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            <button class="btn" type="submit" id="contact-submit">Send message</button>
+            <p class="form-note">Sent straight to info@easyflowautomation.com. We reply within one business day. Prefer to call? <a href="tel:+16319742703">(631) 974-2703</a></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a class="brand" href="/" aria-label="EasyFlow Automation home">
+          <img src="assets/logo.png" alt="" />
+          <span class="word"><b>Easy<span>Flow</span></b><small>AUTOMATION</small></span>
+        </a>
+        <nav style="display:flex;flex-wrap:wrap;gap:6px 22px;"><a href="/ai-automation">AI Automation</a><a href="/ai-voice-receptionist">AI Voice Receptionist</a><a href="/ai-voice-agent">AI Voice Agent</a><a href="/ai-ivr">AI IVR</a><a href="/privacy">Privacy Policy</a></nav><nav style="display:flex;flex-wrap:wrap;gap:6px 22px;"><a href="/ai-receptionist-for-plumbers">For Plumbers</a><a href="/ai-receptionist-for-hvac">For HVAC</a><a href="/ai-receptionist-for-electricians">For Electricians</a><a href="/ai-receptionist-for-auto-repair">For Auto Repair</a><a href="/ai-receptionist-for-cleaning-companies">For Cleaning Companies</a><a href="/ai-receptionist-for-landscapers">For Landscapers</a><a href="/ai-automation-peabody-ma">Peabody, MA</a></nav><nav style="display:flex;flex-wrap:wrap;gap:6px 22px;"><a href="/email-automation">Email Automation</a><a href="/sms-automation">Text & SMS</a><a href="/marketing-automation">Marketing</a><a href="/sales-pipeline">Sales Pipeline</a><a href="/accounting-automation">Accounting</a><a href="/file-automation">Moving Files</a><a href="/meeting-recordings">Meeting Recordings</a></nav>
+        <a href="tel:+17856452184">Call the assistant: (785) 645-2184</a>
+        <a href="mailto:info@easyflowautomation.com">info@easyflowautomation.com</a>
+        <p class="fine">&copy; 2026 EasyFlow Automation. AI phone answering and automation for local businesses.</p>
+      </div>
+    </footer>
+    <script>
+(function(){var form=document.getElementById('contact-form');var status=document.getElementById('form-status');var button=document.getElementById('contact-submit');if(!form)return;
+function showStatus(type,title,text){status.className='form-status show '+type;status.innerHTML='';var b=document.createElement('b');b.textContent=title;var span=document.createElement('span');span.textContent=text;status.appendChild(b);status.appendChild(span);status.scrollIntoView({block:'nearest',behavior:'smooth'});}
+form.addEventListener('submit',function(e){e.preventDefault();var data=new FormData(form);if(data.get('_honey'))return;
+var name=(data.get('name')||'').toString().trim();var email=(data.get('email')||'').toString().trim();var phone=(data.get('phone')||'').toString().trim();var message=(data.get('message')||'').toString().trim();
+if(!name||!email||!message){showStatus('error','A few fields are missing.','Please add your name, email, and what you would like to automate, then try again.');return;}
+var originalText=button.textContent;button.disabled=true;button.textContent='Sending\u2026';status.className='form-status';status.textContent='';
+fetch('https://formsubmit.co/ajax/info@easyflowautomation.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:name,email:email,phone:phone||'Not provided',message:message,_subject:'New EasyFlow inquiry from '+name,_template:'table'})}).then(function(res){if(!res.ok)throw new Error('Request failed');return res.json().catch(function(){return{};});}).then(function(){form.reset();button.disabled=false;button.textContent=originalText;showStatus('success','Message sent, thank you, '+name.split(' ')[0]+'.','We got your note and will reply to '+email+' within one business day. Need us sooner? Call (785) 645-2184.');}).catch(function(){button.disabled=false;button.textContent=originalText;showStatus('error','That did not go through.','Please try again in a moment, email us directly at info@easyflowautomation.com, or call (785) 645-2184 and we will take it from there.');});});})();
+</script>
+  </body>
+</html>
