@@ -392,6 +392,68 @@
         </ul>
 
         <!-- Infographic: one-way flow, on page one right under the hero points -->
+<section>
+        <div class="wrap">
+          <style>
+.efcard{background:linear-gradient(135deg,#08294d 0%,#0a3a6b 60%,#0057c2 100%);border-radius:16px;padding:28px 24px;color:#fff;max-width:520px;margin:0 auto;overflow:hidden;font-family:'Plus Jakarta Sans',system-ui,sans-serif;text-align:left}
+.efcard .head{display:flex;align-items:center;gap:12px}
+.efcard #ef-phone{width:44px;height:44px;border-radius:50%;background:#0a84e6;display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px 4px rgba(55,200,245,.55);flex:none}
+.efcard h1{font-size:19px;font-weight:800;line-height:1.2;margin:0;color:#fff}
+.efcard h1 span{color:#37c8f5}
+.efcard .sub{font-size:13px;color:#cfe8ff;margin:10px 0 16px}
+.efcard #ef-steps{display:flex;flex-direction:column;gap:9px}
+.efcard .row{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 13px;opacity:.25;transform:translateY(4px);transition:all .45s ease}
+.efcard .check{width:23px;height:23px;border-radius:50%;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;flex:none;transition:all .3s}
+.efcard .row b{font-size:15px;display:block;line-height:1.2;color:#fff}
+.efcard .row small{font-size:12.5px;color:#cfe8ff}
+.efcard .foot{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.efcard .tag{font-weight:800;font-size:13.5px;letter-spacing:.4px;color:#fff}
+.efcard .pill{background:#0a84e6;border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;white-space:nowrap;color:#fff}
+</style>
+          <div class="efcard">
+            <div class="head">
+              <div id="ef-phone">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="#fff"/></svg>
+              </div>
+              <h1>Never miss another call.<br><span>Never lose another customer.</span></h1>
+            </div>
+            <div class="sub">Your AI assistant at work, right now:</div>
+            <div id="ef-steps"></div>
+            <div class="foot">
+              <div class="tag">MORE BUSINESS. MORE FREE TIME.</div>
+              <div class="pill">Hear it live: (785) 645-2184</div>
+            </div>
+          </div>
+          <script>
+          (function(){
+            var steps=[
+              {t:"Call answered in 2 rings",s:"24/7, even on the job"},
+              {t:"Appointment booked",s:"Straight into your calendar"},
+              {t:"Confirmation texted",s:"Customer knows you're coming"},
+              {t:"Job saved to your list",s:"Name, number, and details kept"}
+            ];
+            var wrap=document.getElementById('ef-steps');
+            var rows=steps.map(function(st){
+              var d=document.createElement('div');d.className='row';
+              d.innerHTML='<div class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>'+st.t+'</b><small>'+st.s+'</small></div>';
+              wrap.appendChild(d);return d;
+            });
+            var phone=document.getElementById('ef-phone');
+            function cycle(){
+              rows.forEach(function(r){r.style.opacity='.25';r.style.transform='translateY(4px)';var c=r.querySelector('.check');c.style.background='rgba(255,255,255,.15)';c.style.boxShadow='none';});
+              steps.forEach(function(_,i){
+                setTimeout(function(){
+                  var r=rows[i];r.style.opacity='1';r.style.transform='translateY(0)';
+                  var c=r.querySelector('.check');c.style.background='#22c55e';c.style.boxShadow='0 0 10px 2px rgba(34,197,94,.5)';
+                  phone.style.boxShadow='0 0 '+(18+i*6)+'px '+(4+i*2)+'px rgba(55,200,245,.55)';
+                },500+i*850);
+              });
+            }
+            cycle();setInterval(cycle,500+steps.length*850+1600);
+          })();
+          </script>
+        </div>
+      </section>
         <div class="hero-flow">
           <div class="flow-diagram" role="img" aria-label="One-way flow diagram, left to right: a customer calls for help, the AI voice bot answers and books the job, the appointment and call notes are saved to the business calendar and database, and the business calls the original caller back with all the information.">
             <svg class="flow-path" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -471,68 +533,7 @@
       </div>
 
       <!-- What it does -->
-      <section>
-        <div class="wrap">
-          <style>
-.efcard{background:linear-gradient(135deg,#08294d 0%,#0a3a6b 60%,#0057c2 100%);border-radius:16px;padding:28px 24px;color:#fff;max-width:520px;margin:0 auto;overflow:hidden;font-family:'Plus Jakarta Sans',system-ui,sans-serif;text-align:left}
-.efcard .head{display:flex;align-items:center;gap:12px}
-.efcard #ef-phone{width:44px;height:44px;border-radius:50%;background:#0a84e6;display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px 4px rgba(55,200,245,.55);flex:none}
-.efcard h1{font-size:19px;font-weight:800;line-height:1.2;margin:0;color:#fff}
-.efcard h1 span{color:#37c8f5}
-.efcard .sub{font-size:13px;color:#cfe8ff;margin:10px 0 16px}
-.efcard #ef-steps{display:flex;flex-direction:column;gap:9px}
-.efcard .row{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 13px;opacity:.25;transform:translateY(4px);transition:all .45s ease}
-.efcard .check{width:23px;height:23px;border-radius:50%;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;flex:none;transition:all .3s}
-.efcard .row b{font-size:15px;display:block;line-height:1.2;color:#fff}
-.efcard .row small{font-size:12.5px;color:#cfe8ff}
-.efcard .foot{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.efcard .tag{font-weight:800;font-size:13.5px;letter-spacing:.4px;color:#fff}
-.efcard .pill{background:#0a84e6;border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;white-space:nowrap;color:#fff}
-</style>
-          <div class="efcard">
-            <div class="head">
-              <div id="ef-phone">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="#fff"/></svg>
-              </div>
-              <h1>Never miss another call.<br><span>Never lose another customer.</span></h1>
-            </div>
-            <div class="sub">Your AI assistant at work, right now:</div>
-            <div id="ef-steps"></div>
-            <div class="foot">
-              <div class="tag">MORE BUSINESS. MORE FREE TIME.</div>
-              <div class="pill">Hear it live: (785) 645-2184</div>
-            </div>
-          </div>
-          <script>
-          (function(){
-            var steps=[
-              {t:"Call answered in 2 rings",s:"24/7, even on the job"},
-              {t:"Appointment booked",s:"Straight into your calendar"},
-              {t:"Confirmation texted",s:"Customer knows you're coming"},
-              {t:"Job saved to your list",s:"Name, number, and details kept"}
-            ];
-            var wrap=document.getElementById('ef-steps');
-            var rows=steps.map(function(st){
-              var d=document.createElement('div');d.className='row';
-              d.innerHTML='<div class="check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>'+st.t+'</b><small>'+st.s+'</small></div>';
-              wrap.appendChild(d);return d;
-            });
-            var phone=document.getElementById('ef-phone');
-            function cycle(){
-              rows.forEach(function(r){r.style.opacity='.25';r.style.transform='translateY(4px)';var c=r.querySelector('.check');c.style.background='rgba(255,255,255,.15)';c.style.boxShadow='none';});
-              steps.forEach(function(_,i){
-                setTimeout(function(){
-                  var r=rows[i];r.style.opacity='1';r.style.transform='translateY(0)';
-                  var c=r.querySelector('.check');c.style.background='#22c55e';c.style.boxShadow='0 0 10px 2px rgba(34,197,94,.5)';
-                  phone.style.boxShadow='0 0 '+(18+i*6)+'px '+(4+i*2)+'px rgba(55,200,245,.55)';
-                },500+i*850);
-              });
-            }
-            cycle();setInterval(cycle,500+steps.length*850+1600);
-          })();
-          </script>
-        </div>
-      </section>
+      
       <section class="alt" data-fade>
         <div class="wrap">
           <h2>What it does for you</h2>
